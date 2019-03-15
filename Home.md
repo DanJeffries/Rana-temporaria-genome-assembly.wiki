@@ -1,1 +1,53 @@
-Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all information on the assembly of the Rana temporaria genome produced in Lausanne, Switzerland
+Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all information on the assembly of the Rana temporaria genome produced in Lausanne, Switzerland.
+
+This home page will lead you to the relevant sections of the analyses:
+
+1. R. temporaria genome 1. READS and ASSEMBLY STATS
+    * Raw read stats
+    * Read stats
+    * FALCON assembly stats
+    * Optical mapping scaffolded assembly stats 
+    * BUSCO scores for OM + PB assembly
+* DONE [x]
+
+2. R. temporaria genome 2. READ ALIGNMENT
+    * Aligning raw reads to assembly
+    * Aligning corrected reads to assembly
+    * Curating SAM/BAM files
+* DONE [x]
+
+3. R. temporaria genome 3. BLOBTOOLS
+* DONE [x]
+
+4. R. temporaria genome 4. PURGEHAPLOTIGS
+    * Purging with corrected reads
+        * -l5 -m20 -h100
+        * -l5 -m20 -h100 Curated genome stats
+        * -l5 -m20 -h100 BUSCO
+
+        * -l5 -m25 -h10
+        * -l5 -m25 -h10 Curated genome stats
+        * -l5 -m25 -h10 BUSCO
+
+        * -l5 -m23 -h100 
+        * -l5 -m23 -h100 Curated genome stats
+        * -l5 -m23 -h100 BUSCO
+
+5. R. temporaria genome 5. REPEATS
+    * Introduction
+    * Replong
+    * RepeatModeler
+    * RED
+        * Vsearch
+
+6. Mitochondrion
+
+7. R. temporaria genome 7. LINKAGE MAP
+
+8. R. temporaria genome 8. ANCHORING
+* To Do 
+
+9. R. temporaria genome 9. ANNOTATION
+
+
+10. R. temporaria genome 10. COMPARATIVE GENOMICS
