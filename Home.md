@@ -1,6 +1,6 @@
 Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all information on the assembly of the Rana temporaria genome produced in Lausanne, Switzerland.
 
-This home page will lead you to the relevant sections of the analyses:
+This home page will lead you to the relevant sections of the analyses. Any bespoke code used will be available in the `code` directory of this repo.
 
 1. R. temporaria genome 1. READS and ASSEMBLY STATS
     * Raw read stats
@@ -8,16 +8,15 @@ This home page will lead you to the relevant sections of the analyses:
     * FALCON assembly stats
     * Optical mapping scaffolded assembly stats 
     * BUSCO scores for OM + PB assembly
-* DONE [x]
 
 2. R. temporaria genome 2. READ ALIGNMENT
     * Aligning raw reads to assembly
     * Aligning corrected reads to assembly
     * Curating SAM/BAM files
-* DONE [x]
+
 
 3. R. temporaria genome 3. BLOBTOOLS
-* DONE [x]
+
 
 4. R. temporaria genome 4. PURGEHAPLOTIGS
     * Purging with corrected reads
@@ -38,7 +37,7 @@ This home page will lead you to the relevant sections of the analyses:
     * Replong
     * RepeatModeler
     * RED
-        * Vsearch
+    * Vsearch
 
 6. Mitochondrion
 
