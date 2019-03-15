@@ -41,7 +41,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
 
 6. Mitochondrion
 
-7. R. temporaria genome 7. LINKAGE MAP
+7. [LINKAGE MAP](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/7.-Linkage-map
 
 8. R. temporaria genome 8. ANCHORING
 * To Do 
