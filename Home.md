@@ -2,9 +2,9 @@ Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all info
 
 This home page will lead you to the relevant sections of the analyses. Any bespoke code used will be available in the `code` directory of this repo.
 
-1. R. temporaria genome 1. READS and ASSEMBLY STATS
+1. [Read and assembly statistics](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/1.-Reads-and-assembly-stats)
     * Raw read stats
-    * Read stats
+    * Corrected read stats
     * FALCON assembly stats
     * Optical mapping scaffolded assembly stats 
     * BUSCO scores for OM + PB assembly
