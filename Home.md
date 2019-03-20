@@ -2,6 +2,8 @@ Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all info
 
 This home page will lead you to the relevant sections of the analyses. Any bespoke code used will be available in the `code` directory of this repo.
 
+**NOTE**: the paper for this assembly is forthcoming, so we ask that you do not publish anything with this assembly until this paper is out at least on BiorXiv. 
+
 1. [Read and assembly statistics](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/1.-Reads-and-assembly-stats)
     * Raw read stats
     * Corrected read stats
