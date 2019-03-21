@@ -21,7 +21,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
     * Optical mapping scaffolded assembly stats 
     * BUSCO scores for OM + PB assembly
 
-2. R. temporaria genome 2. READ ALIGNMENT
+2. [READ ALIGNMENT](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/2.-Read-alignment)
     * Aligning raw reads to assembly
     * Aligning corrected reads to assembly
     * Curating SAM/BAM files
