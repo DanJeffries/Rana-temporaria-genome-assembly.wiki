@@ -29,31 +29,20 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
 
 3. [Blobtools](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/3.-Blobtools)
 
+4. [Linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/7.-Linkage-map)
 
-4. [Identifying heterozygous regions in the assembly]
-    * Purging with corrected reads
-        * -l5 -m20 -h100
-        * -l5 -m20 -h100 Curated genome stats
-        * -l5 -m20 -h100 BUSCO
+5. [Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/4.-Identifying-heterozygous-regions-in-the-assembly)
+    * PurgeHaplotigs
 
-        * -l5 -m25 -h10
-        * -l5 -m25 -h10 Curated genome stats
-        * -l5 -m25 -h10 BUSCO
-
-        * -l5 -m23 -h100 
-        * -l5 -m23 -h100 Curated genome stats
-        * -l5 -m23 -h100 BUSCO
-
-5. R. temporaria genome 5. REPEATS
+6. Repeats
     * Introduction
     * Replong
     * RepeatModeler
     * RED
     * Vsearch
 
-6. Mitochondrion
+7. Mitochondrion
 
-7. [Linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/7.-Linkage-map)
 
 8. R. temporaria genome 8. ANCHORING
 * To Do 
