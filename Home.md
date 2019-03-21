@@ -27,7 +27,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
     * Curating SAM/BAM files
 
 
-3. R. temporaria genome 3. BLOBTOOLS
+3. [BLOBTOOLS](
 
 
 4. R. temporaria genome 4. PURGEHAPLOTIGS
