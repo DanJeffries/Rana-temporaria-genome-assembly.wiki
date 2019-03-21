@@ -2,7 +2,7 @@ Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all info
 
 # Myrtille
 
-This assembly wouldn't be possible if not for our precious "Myrtille" (which translates into Blueberry in English). She was a large mature female who lived a long life in an extremely picturesque pond in the Swiss alps. She selflessly donated her body to science and for that we thank her. Here she is in her alpine home.
+This assembly wouldn't be possible if not for our precious "Myrtille" (which translates into Blueberry in English). She was a large mature female who lived a long and happy life in an extremely picturesque pond in the Swiss alps. She selflessly donated her body to science and for that we thank her. Here she is in her alpine home.
 
 [[https://github.com/DanJeffries/Rana-temporaria-genome-assembly/blob/master/figures/IMG_5546.JPG]]
 Photo credit: Christophe Dufresnes & Nico Rodrigues
