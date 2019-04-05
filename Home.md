@@ -31,7 +31,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
 
 4. [Linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/4.-Linkage-map)
 
-5. [Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/4.-Identifying-heterozygous-regions-in-the-assembly)
+5. [Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/5.-Identifying-heterozygous-regions-in-the-assembly)
     * PurgeHaplotigs
 
 6. Repeats
