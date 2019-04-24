@@ -35,7 +35,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
     * PurgeHaplotigs
     * Identifying haplotigs using the linkage map
 
-6. Anchoring scaffolds to the linkage map
+6. [Anchoring scaffolds to the linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/6.-Anchoring-scaffolds-to-the-linkage-map)
     * Aligning linkage mapped tags to the genome
     * ALLMAPS (using 3 separate linkage maps)
 
