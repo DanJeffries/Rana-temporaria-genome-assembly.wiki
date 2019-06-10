@@ -31,15 +31,16 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
 
 4. [Linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/4.-Linkage-map)
 
-5. [Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/5.-Identifying-heterozygous-regions-in-the-assembly)
-    * PurgeHaplotigs
-    * Identifying haplotigs using the linkage map
-
-6. [Anchoring scaffolds to the linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/6.-Anchoring-scaffolds-to-the-linkage-map)
+5. [Anchoring scaffolds to the linkage map](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/6.-Anchoring-scaffolds-to-the-linkage-map)
     * Aligning linkage mapped tags to the genome
     * ALLMAPS (using 3 separate linkage maps)
 
-6. Repeats
+6.[Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/5.-Identifying-heterozygous-regions-in-the-assembly)
+    * PurgeHaplotigs
+    * Identifying haplotigs using the linkage map
+
+
+7. Repeats
     * Introduction
     * Replong
     * RepeatModeler
@@ -49,10 +50,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
 7. Mitochondrion
 
 
-8. R. temporaria genome 8. ANCHORING
-* To Do 
-
-9. R. temporaria genome 9. ANNOTATION
+8. R. temporaria genome 9. ANNOTATION
 
 
-10. R. temporaria genome 10. COMPARATIVE GENOMICS
+9. R. temporaria genome 10. COMPARATIVE GENOMICS
