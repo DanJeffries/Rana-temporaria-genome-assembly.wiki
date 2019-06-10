@@ -35,7 +35,7 @@ This home page will lead you to the relevant sections of the analyses. Any bespo
     * Aligning linkage mapped tags to the genome
     * ALLMAPS (using 3 separate linkage maps)
 
-6.[Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/5.-Identifying-heterozygous-regions-in-the-assembly)
+6. [Identifying heterozygous regions in the assembly](https://github.com/DanJeffries/Rana-temporaria-genome-assembly/wiki/5.-Identifying-heterozygous-regions-in-the-assembly)
     * PurgeHaplotigs
     * Identifying haplotigs using the linkage map
 
