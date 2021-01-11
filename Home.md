@@ -1,4 +1,4 @@
-Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all information on the assembly of the European common frog (*Rana temporaria*) genome, produced in Lausanne, Switzerland by Dan Jeffries. 
+Welcome to the Rana-temporaria-genome-assembly wiki! Here you will find all information on the assembly of the European common frog (*Rana temporaria*) genome, produced in Lausanne, Switzerland by Dr. Dan Jeffries in the lab of Prof. Nicolas Perrin. 
 
 # Myrtille
 
