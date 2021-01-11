@@ -12,4 +12,4 @@ Photo credit: Christophe Dufresnes & Nico Rodrigues
 
 This home page will lead you to the relevant sections of the analyses (see links to the right). Any bespoke scripts used will be available in the `code` directory of this repo. Some analyses can be found in jupyter notebooks which may be too large to view in github. In which case you can view them but pasting the URL for the notebook into [jupyter nbviewer](https://nbviewer.jupyter.org/).
 
-**NOTE**: the paper for this assembly is forthcoming, so we ask that you do not publish anything with this assembly until this paper is out at least on BiorXiv. 
+**NOTE**: I will happily share the current assembly with anyone who would like to use it (contact me at dljeffries86@gmail.com), but the paper for this assembly is still in prep, so we ask that you do not publish anything with this assembly until this paper is out at least on BiorXiv. Cheers!
